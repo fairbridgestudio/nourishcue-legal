@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NourishCue™ — Privacy Policy, Health Disclaimer &amp; Terms</title>
+  <style>
+    :root {
+      --cream: #F8F7F2;
+      --white: #FFFFFF;
+      --forest: #1E3A2F;
+      --sage-trim: #84A98C;
+      --sage-tint: #E8F0EA;
+      --sage-text: #5F7D6B;
+      --emerald: #10B981;
+      --ink: #1A2421;
+      --muted: #4B5563;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background-color: var(--cream);
+      color: var(--ink);
+      line-height: 1.65;
+    }
+    header {
+      background: var(--forest);
+      color: var(--white);
+      padding: 2.25rem 1.25rem;
+      text-align: center;
+    }
+    .brand {
+      font-size: 1.75rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin: 0;
+    }
+    .brand span { color: var(--emerald); }
+    .subtitle {
+      margin: 0.4rem 0 0;
+      color: #D1E3D8;
+      font-size: 0.95rem;
+    }
+    nav {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin: 1.25rem auto 0;
+      max-width: 780px;
+    }
+    nav a {
+      text-decoration: none;
+      background: var(--white);
+      color: var(--forest);
+      border: 1.2px solid var(--sage-trim);
+      padding: 0.45rem 0.95rem;
+      border-radius: 999px;
+      font-size: 0.875rem;
+      font-weight: 600;
+    }
+    nav a:hover {
+      background: var(--forest);
+      color: var(--white);
+    }
+    main {
+      max-width: 780px;
+      margin: 1.5rem auto 3rem;
+      padding: 0 1rem;
+    }
+    .card {
+      background: var(--white);
+      border: 1.2px solid var(--sage-trim);
+      border-radius: 16px;
+      padding: 1.5rem 1.75rem;
+      margin-bottom: 1.25rem;
+      box-shadow: 0 2px 6px rgba(30, 58, 47, 0.04);
+    }
+    h2 {
+      color: var(--forest);
+      margin-top: 0;
+      font-size: 1.35rem;
+      border-bottom: 1px solid var(--sage-tint);
+      padding-bottom: 0.5rem;
+    }
+    h3 {
+      color: var(--forest);
+      font-size: 1.05rem;
+      margin: 1.25rem 0 0.4rem;
+    }
+    p, li { color: var(--ink); font-size: 0.96rem; }
+    ul { padding-left: 1.25rem; }
+    li { margin-bottom: 0.45rem; }
+    .callout {
+      background: var(--sage-tint);
+      border-left: 4px solid var(--emerald);
+      padding: 0.9rem 1rem;
+      border-radius: 8px;
+      margin: 1rem 0;
+      font-size: 0.93rem;
+    }
+    .meta {
+      font-size: 0.85rem;
+      color: var(--sage-text);
+      text-align: center;
+      margin-bottom: 1.25rem;
+    }
+    footer {
+      text-align: center;
+      padding: 1.5rem 1rem 2.5rem;
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+    a.link { color: var(--forest); font-weight: 600; }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1 class="brand">Nourish<span>Cue™</span></h1>
+  <p class="subtitle">Privacy Policy, Health &amp; Safety Disclaimer, and Terms of Use</p>
+</header>
+
+<nav>
+  <a href="#privacy">Privacy Policy</a>
+  <a href="#health">Health &amp; Safety Disclaimer</a>
+  <a href="#terms">Terms of Use</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<main>
+  <p class="meta">Effective Date: December 1, 2026 &nbsp;•&nbsp; App Package: com.nourishcue.app</p>
+
+  <!-- PRIVACY POLICY -->
+  <section id="privacy" class="card">
+    <h2>1. Privacy Policy</h2>
+    <div class="callout">
+      <strong>Local-First by Design:</strong> NourishCue™ stores your recipes, pantry items, meal plans, habits, sleep logs, weight logs, and behavioral check-ins <strong>locally on your device</strong> in an encrypted database. We do not operate tracking servers and we never sell your personal data.
+    </div>
+
+    <h3>Information Stored on Your Device</h3>
+    <ul>
+      <li><strong>User-Entered Content:</strong> Recipes, custom ingredients, local store prices, meal plans, dietary profiles, daily habits, sleep logs, optional weight/body metrics, optional calorie/energy profile settings, optional fasting window settings, and 30-Second Pre-Bite Check-In notes.</li>
+      <li><strong>On-Device Encryption:</strong> Sensitive local records are stored inside an encrypted SQLCipher Room database protected by hardware-backed Android Keystore keys.</li>
+    </ul>
+
+    <h3>Optional Backups &amp; Cloud Sync</h3>
+    <ul>
+      <li><strong>Manual Export / Import:</strong> You may export a backup file to your device storage or personal cloud drive at any time.</li>
+      <li><strong>Optional Google Sign-In &amp; Drive Backup:</strong> If you choose to sign in with Google, NourishCue™ uses your own private Google Drive <code>appDataFolder</code> solely to back up and restore your app data. We do not have access to your Drive files.</li>
+    </ul>
+
+    <h3>Third-Party Services &amp; Network Requests</h3>
+    <ul>
+      <li><strong>Barcode &amp; Food Lookups:</strong> When you scan a barcode or search the global food database, the barcode or query is sent to Open Food Facts to retrieve nutrition information.</li>
+      <li><strong>Web Recipe Importer:</strong> When you paste a recipe URL, the app fetches that public webpage directly from your device to parse ingredients and directions.</li>
+      <li><strong>Subscriptions (Google Play Billing):</strong> Pro subscriptions and free trials are processed securely by Google Play. We do not collect or store your payment card details.</li>
+      <li><strong>Camera &amp; Notifications Permissions:</strong> Camera access is used solely for scanning grocery barcodes or attaching recipe photos. Notification permission is strictly opt-in for local gentle reminders.</li>
+    </ul>
+
+    <h3>Data Deletion &amp; Children's Privacy</h3>
+    <p>Because your data is stored locally on your device, you can delete it at any time by clearing the app's storage or uninstalling NourishCue™ (and deleting any backup files you saved to your personal Google Drive). NourishCue™ is not directed to children under 13 (or the applicable age of digital consent in your region), and we do not knowingly collect data from children.</p>
+  </section>
+
+  <!-- HEALTH & SAFETY DISCLAIMER -->
+  <section id="health" class="card">
+    <h2>2. Health, Allergen &amp; Safety Disclaimer</h2>
+    <div class="callout">
+      <strong>Not Medical Advice:</strong> NourishCue™ is an educational wellness, habit-building, and grocery budgeting tool. It is <strong>not a medical device</strong> and does not diagnose, treat, cure, or prevent any disease, medical condition, or eating disorder.
+    </div>
+
+    <ul>
+      <li><strong>Consult a Healthcare Professional:</strong> Always consult a qualified physician or registered dietitian before making significant changes to your diet, calorie intake, fasting schedule, or weight—especially if you are pregnant, nursing, under 18, taking prescription medication, or managing a medical condition.</li>
+      <li><strong>Allergens, Barcodes &amp; Food Safety:</strong> Barcode scans (Open Food Facts), web-imported recipes, dietary profile filters (e.g., Vegetarian, Vegan), and Smart Swaps are automated estimates. You are solely responsible for verifying physical product labels for food allergens or intolerances and following safe food handling and cooking temperatures.</li>
+      <li><strong>Nutritional &amp; Pricing Estimates:</strong> Daily nutrient targets (including NIH/AHA reference values and Mifflin-St Jeor energy estimates) and multi-store grocery prices are approximations for general educational wellness and budgeting only. Actual nutritional needs and retail checkout totals will vary.</li>
+      <li><strong>Dietary Sugar, Net Carb &amp; Glycemic Estimates:</strong> Sugar and net-carb values are estimates derived from general food databases and Open Food Facts. NourishCue™ does not measure, monitor, or predict blood glucose levels and must never be used to diagnose, treat, or manage diabetes, prediabetes, hypoglycemia, or to determine insulin or medication dosages.</li>
+      <li><strong>Optional Fasting &amp; Eating Windows:</strong> Flexible eating-window timers are optional habit tools for healthy adults and are not suitable for everyone. Stop immediately and consult a healthcare provider if you experience dizziness, fainting, or disordered eating patterns.</li>
+      <li><strong>Behavioral Tools &amp; Sleep Audio Safety:</strong> The 30-Second Pre-Bite Check-In, 4Rs framework, and CBT mindset cards are self-guided habit tools—not psychotherapy, clinical counseling, or crisis intervention. Sleep soundscapes are for relaxation only; never listen to sleep audio while driving or operating machinery, and always keep audio at safe listening volumes.</li>
+    </ul>
+  </section>
+
+  <!-- TERMS OF USE -->
+  <section id="terms" class="card">
+    <h2>3. Terms of Use &amp; Limitation of Liability</h2>
+    <ul>
+      <li><strong>Personal Use:</strong> NourishCue™ is provided by FairBridge Studio LLC for personal, non-commercial use. You retain ownership of any custom recipes, notes, and backups you create.</li>
+      <li><strong>Subscriptions &amp; Free Trials:</strong> NourishCue™ Simple is free with no ads. Optional NourishCue™ Pro subscriptions (including any 7-day free trial) are billed and managed through your Google Play account and renew automatically unless canceled at least 24 hours before the end of the current period in Google Play Subscriptions.</li>
+      <li><strong>Open Data Attribution:</strong> Food nutrition data and product images retrieved via barcode or online search are sourced from <a class="link" href="https://world.openfoodfacts.org" target="_blank" rel="noopener">Open Food Facts</a>, made available under the <a class="link" href="https://opendatacommons.org/licenses/odbl/" target="_blank" rel="noopener">Open Database License (ODbL)</a> and <a class="link" href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener">CC-BY-SA</a>.</li>
+      <li><strong>"As-Is" &amp; Limitation of Liability:</strong> NourishCue™ is provided "as is" and "as available" without warranties of any kind. To the fullest extent permitted by law, FairBridge Studio LLC shall not be liable for any indirect, incidental, special, or consequential damages arising from your use of the app, reliance on nutritional or pricing estimates, or loss of locally stored data.</li>
+      <li><strong>Updates to This Policy:</strong> We may update this Privacy Policy, Disclaimer, and Terms from time to time. The "Effective Date" at the top of this page reflects the latest revision.</li>
+    </ul>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="card">
+    <h2>4. Contact</h2>
+    <p>Questions about your privacy, data, or subscriptions? Reach out to <strong>FairBridge Studio LLC</strong> at:</p>
+    <p><a class="link" href="mailto:fairbridgestudiollc@gmail.com">fairbridgestudiollc@gmail.com</a></p>
+  </section>
+</main>
+
+<footer>
+  &copy; 2026 FairBridge Studio LLC. All rights reserved. NourishCue™.
+</footer>
+
+</body>
+</html>
